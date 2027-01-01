@@ -1,0 +1,17 @@
+Compiled executable files
+
+*.exe
+
+C/C++ object files
+
+*.o
+*.obj
+
+Debug files
+
+*.pdb
+*.ilk
+
+Temporary files
+
+*.tmp
