@@ -1,37 +1,44 @@
-BCA Semester 01
+# BCA Semester 01 - C Programming
 
-Introduction
+## Introduction
 
-This repository contains academic programming practicals, notes, and learning resources for BCA Semester 1 students.
+This repository contains academic programming practicals, notes, assignments, and learning resources for C Programming for BCA Semester 1 students.
 
-Contents
+## Contents
 
-- C Programming Fundamentals
-- Basic C Programs
+- Introduction to C Programming
+- Basic Input and Output
+- Variables and Data Types
+- Operators and Expressions
 - Conditional Statements
 - Loops
 - Functions
 - Arrays
+- Strings
+- Pointers
+- Structures and Unions
 - Practical Assignments
 
-Programming Language
+## Programming Language
 
 - C
 
-Tools
+## Tools
 
 - Visual Studio Code
 - GCC Compiler
 
-Learning Objectives
+## Learning Objectives
 
-- Understand programming fundamentals.
-- Develop logical thinking.
-- Practice writing C programs.
-- Learn basic problem-solving techniques.
+- Understand the fundamentals of C Programming.
+- Learn variables, data types, and operators.
+- Understand conditional statements and loops.
+- Develop logical thinking and problem-solving skills.
+- Learn functions, arrays, strings, and pointers.
+- Practice writing and executing C programs.
 
-Author
+## Author
 
-Dev Maurya
+**Dev Maurya**
 
 GitHub: https://github.com/DevMaurya01
