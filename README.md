@@ -23,14 +23,6 @@ Tools
 - Visual Studio Code
 - GCC Compiler
 
-Repository Structure
-
-BCA_Semester_01/
-│
-├── C_Programs/
-├── Practical_Assignments/
-└── README.md
-
 Learning Objectives
 
 - Understand programming fundamentals.
