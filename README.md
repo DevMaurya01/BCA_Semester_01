@@ -1,4 +1,4 @@
-# BCA Semester 01 - C Programming
+# BCA Semester 01 : C Programming
 
 ## Introduction
 
